@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prediktor L1 - Análisis de Partidos</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="main-container">
+        <header>
+            <h1>Prediktor L1 ⚽</h1>
+            <p class="subtitle">El poder del Big Data y la IA para analizar y predecir los resultados de la Liga Peruana.</p>
+        </header>
+
+        <main>
+            <div class="prediction-box">
+                <h2>Elige los equipos para el análisis</h2>
+                <div class="selectors-container">
+                    <div class="team-selector">
+                        <label for="home-team">Equipo Local</label>
+                        <select id="home-team" class="team-dropdown"></select>
+                    </div>
+                    <div class="vs-separator">VS</div>
+                    <div class="team-selector">
+                        <label for="away-team">Equipo Visitante</label>
+                        <select id="away-team" class="team-dropdown"></select>
+                    </div>
+                </div>
+                <button id="predict-button">Predecir Partido</button>
+            </div>
+
+            <div id="result-container" class="result-container hidden">
+                <h2>Análisis del Partido</h2>
+                <div class="match-display">
+                    <div class="team-result">
+                        <img id="home-logo" src="" alt="Logo Local" class="team-logo">
+                        <h3 id="home-team-name"></h3>
+                    </div>
+                    <div class="prediction-details">
+                        <p id="prediction-text" class="prediction-main-text"></p>
+                        <div id="confidence-bars">
+                            <!-- Las barras de confianza se generarán aquí -->
+                        </div>
+                    </div>
+                    <div class="team-result">
+                        <img id="away-logo" src="" alt="Logo Visitante" class="team-logo">
+                        <h3 id="away-team-name"></h3>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Geomar Willy Fernandez Camacho - 2025</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
